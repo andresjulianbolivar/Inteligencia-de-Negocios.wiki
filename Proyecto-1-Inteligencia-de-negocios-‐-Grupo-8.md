@@ -7,4 +7,4 @@ A continuación se presenta el algoritmo que implementó cada persona
 - Luis Pinilla - 202221306 - Naive Bayes
 
 ## **Sección 1. Canvas de aprendizaje automático.**
-En el siguiente enlace se puede consultar el Canvas de aprendizaje automático: [Canvas]().
+En el siguiente enlace se puede consultar el Canvas de aprendizaje automático: [Canvas](https://github.com/andresjulianbolivar/Inteligencia-de-Negocios/blob/main/docs/CanvasML%20-Proyecto%201.pdf).
