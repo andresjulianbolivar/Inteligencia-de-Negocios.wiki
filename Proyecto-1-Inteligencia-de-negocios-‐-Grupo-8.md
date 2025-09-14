@@ -11,6 +11,7 @@ En el siguiente enlace se puede consultar el Canvas de aprendizaje automático: 
 
 ## **Sección 2. Entendimiento y preparación de los datos.**
 En el siguiente enlace se puede consultar el notebook donde se realiza todo el entendimiento y preparación de los datos junto con su respectiva descripción y documentación: [notebook_proyecto](https://github.com/andresjulianbolivar/Inteligencia-de-Negocios/blob/main/src/proyecto.ipynb).
+Del mismo modo, se adjunta la referencia al archivo CSV donde se guardaron los datos resultantes del proceso de entendimiento y preparación de los datos: [DatosEntrenamiento](https://github.com/andresjulianbolivar/Inteligencia-de-Negocios/blob/main/data/DatosEntrenamiento.csv).
 
 ## **Sección 3. Modelado y evaluación.**
 En el siguiente enlace se puede consultar el notebook donde se realiza todo el proceso de modelado y su respectiva evaluación. Asimismo, en el notebook se puede encontrar la documentación de todo el proceso realizado: [notebook_proyecto](https://github.com/andresjulianbolivar/Inteligencia-de-Negocios/blob/main/src/proyecto.ipynb).
@@ -23,7 +24,7 @@ Asimismo, en el siguiente enlace se puede consultar **c)** los datos de prueba e
 Por último, **d)** se adjunta el enlace del video donde se explican los principales resultados obtenidos: [Video](https://youtu.be/csDZfJ6dfyI?si=OMNJD1NRcbCK_-0J).
 
 ## **Sección 5. Trabajo en equipo.**
-Adicionalmente, se presenta el documento donde se registra el trabajo en equipo realizado durante el proyecto: [Trabajo en equipo](https://github.com/andresjulianbolivar/Inteligencia-de-Negocios/blob/main/docs/Declaraci%C3%B3n%20de%20trabajo%20en%20equipo%20-%20Proyecto%201.docx).
+Adicionalmente, se presenta el documento donde se registra el trabajo en equipo realizado durante el proyecto: [Trabajo en equipo](https://github.com/andresjulianbolivar/Inteligencia-de-Negocios/blob/main/docs/Declaraci%C3%B3n%20de%20trabajo%20en%20equipo%20-%20Proyecto%201.pdf).
 
 Finalmente, en caso de ser necesario, se adjunta la referencia al notebook del proyecto en formato PDF y HTML:
 - [Notebook.pdf](https://github.com/andresjulianbolivar/Inteligencia-de-Negocios/blob/main/docs/proyecto.pdf)
